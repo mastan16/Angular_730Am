@@ -1,0 +1,22 @@
+<script>
+    let str = 'Hello World';
+    let char='';
+    let result='';
+    for (let i = 0; i < str.length; i++) {
+        char=str[i];
+
+        if(char>='A' && char<='Z'){
+          result=result+char.toLowerCase();  //covert upper to lower case
+        }
+        else if(char>='a' && char<='z') {
+            result=result+char.toUpperCase();  //cover lower to upper case
+        }
+        else{
+            result=result+char;        // keep space as it is
+        }
+
+    }
+
+    console.log(result);
+
+</script>

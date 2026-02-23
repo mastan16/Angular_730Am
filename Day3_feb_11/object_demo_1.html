@@ -1,0 +1,23 @@
+<script>
+let a=[10,20];
+let b={x:100,y:200};
+
+// Every array is an object
+console.log(a,typeof a);
+console.log(b,typeof b);
+
+
+console.log(Array.isArray(a));
+console.log(Array.isArray(b));
+
+// Every array is an object, but every object is not an array
+console.log(a instanceof Object);
+console.log(b instanceof Object);
+
+console.log('********************');
+
+console.log(a instanceof Array);
+console.log(b instanceof Array);
+
+
+</script>

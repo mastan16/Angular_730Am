@@ -1,0 +1,26 @@
+<script>
+ class Student{
+    firstName='Virat';
+    lastName='Kohli'
+
+     fullName1(){   //Regular : How the function is called (this-student)
+
+         console.log('fullName1:',this);
+         console.log(this.firstName,this.lastName);
+    }
+    fullName2=()=>{   //arrow:this  where the function is written (this-student)
+
+         console.log('fullName2:',this);
+         console.log(this.firstName,this.lastName);
+    }
+ }
+
+ let stuObj=new Student();
+ stuObj.fullName1();
+ stuObj.fullName2();
+
+ setTimeout(stuObj.fullName2,5000);
+ setTimeout(stuObj.fullName1,10000);
+
+
+</script>

@@ -1,0 +1,29 @@
+<script>
+let cars=['Tata','Honda','Maruti','Hyundai']
+
+//what valus is at index 2
+console.log('car at index 2:',cars.at(2));   //Maruti
+
+//at what index 'Maruti is present?
+
+console.log('index where maruti is sotred:',cars.indexOf('Maruti')); //2
+
+
+let employees=[
+{id:1,name:'Amit Sharma',role:'Manager',salary:85000,status:'Active',gender:'male'},
+{id:2,name:'Priya Verma',role:'Developer',salary:65000,status:'Active',gender:'female'},
+{id:3,name:'Rahul Mehta',role:'Tester',salary:38000,status:'Active',gender:'male'},
+{id:4,name:'Sneha Iyer',role:'Developer',salary:42000,status:'Active',gender:'female'},
+{id:5,name:'Karan Singh',role:'Manager',salary:52000,status:'Active',gender:'male'},
+{id:6,name:'Neha Gupta',role:'Tester',salary:72000,status:'Active',gender:'female'}
+];
+
+//display first female employee
+
+let first_female_emp=employees.find((emp)=>emp.gender=='female');
+console.log('first_female_emp: ',first_female_emp);
+
+let Ind_first_female_emp=employees.find((emp)=>emp.gender=='female');
+console.log('first_female_emp: ',first_female_emp);
+
+</script>

@@ -1,0 +1,45 @@
+ES_6 and Beyond
+===============
+-Array De-Structuring
+-for-in  & for-of loop
+-Enhanced Object Literal
+- set  &
+- Map   collections
+
+
+
+
+
+
+
+
+
+
+set
+====
+-A set is a Javascript Object that stores unique values.
+-Set can be iterated using loop, forEach()
+-Set Properties:
+      No Duplicate values
+      Maintains Insertion Order
+      Can store any data type
+      No indexing
+-When To Use Set
+      Remove Duplicates easily
+      Fast lookups(0(1))
+
+
+
+
+
+Map
+===
+-Map is a collection that stores data in key-value format.
+-Map Properties:
+      keys can be of any datatype Values can be of any datatype 
+      Keys are unique.
+      Insertion Order is preserved
+Why Do We need Map:
+       when keys are not strings
+       For Dynamic key-value data
+       Faster

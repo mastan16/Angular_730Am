@@ -1,0 +1,31 @@
+
+ <!-- Shift the characters by the next character
+   input:  'abcxyz'
+   output: 'bcdyza' -->
+
+<script>
+
+   let str='abcxyz';
+   let result='';
+
+   for(let i=0;i<str.length;i++)
+   {
+         
+    if(str[i]>='a'&& str[i]<='z'){
+        if(str[i]=='z'){
+            result=result+'a';  
+        }
+        else
+        {
+            result=result+ String.fromCharCode(str[i].charCodeAt(0)+1);
+        }
+
+    }
+    
+
+   }
+
+    console.log(result);
+
+
+</script>

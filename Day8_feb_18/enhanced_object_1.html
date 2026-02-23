@@ -1,0 +1,31 @@
+<script>
+//Es_5
+
+let user={
+    firstName:'virat',
+    lastname:'kohli',
+    fullname1: function(){ //ES_5
+      console.log(this.firstName,this.lastname);
+    },
+    fullname2(){//ES_6
+      console.log(this.firstName,this.lastname);
+    }
+}
+user.fullname1()
+user.fullname2()
+
+
+
+function createlaptop(brand,model,price,processor)
+{
+  /*  return{         //ES_5  
+    brand:brand,
+    model,model,
+    price,price,
+    processor,processor,
+
+   }*/
+  return{brand,model,price,processor}  //ES_6     //Enhance object literal
+}
+console.log(createlaptop('HP','ProBook',50000,'Intel'));
+</script>

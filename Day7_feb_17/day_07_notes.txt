@@ -1,0 +1,24 @@
+ES_6 Beyond
+============
+
+1. Template Literals
+2. let & const
+3. arrow function  
+4. exponent operator (2**5)
+5. optional chaining ?. (?.)
+6. default param value   (need to give the defalult value)
+7. REST param  (...)
+8. Spread operator  (...)
+9. de-structuring (object,array)
+
+
+
+
+
+
+
+
+REST param vs Spread
+====================
+-when ...  are used as function param, that is REST param
+ Rest all places it is Spread operator

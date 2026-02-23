@@ -1,0 +1,30 @@
+<script>
+  function varDemo() {
+    if (true) {
+        var a=10;
+        console.log(`inside block:${a}`);
+    }
+     console.log(`outside block:${a}`);
+
+     // hence does not support block scope
+
+    for(var i=1;i<=3;i++)
+    {
+        console.log(`inside For Loop: ${i}`);
+    }
+    console.log(`outside For Loop: ${i}`);
+
+
+     function letDemo() {
+    if (true) {
+        let x=10;
+        console.log(`inside block:${x}`);
+    }
+    // console.log(`outside block:${x}`);
+  }letDemo()
+
+
+  }
+  
+  varDemo();
+</script>

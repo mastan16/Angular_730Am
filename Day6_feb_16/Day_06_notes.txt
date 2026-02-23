@@ -1,0 +1,21 @@
+Arrow functions
+===============
+-Shorter Syntax
+-implicit return (return is not required)
+-body is optional
+-uses 'this' from the lexical/outer scope
+
+
+'this'
+======
+
+'this' refers to the object that is executing the current function.
+
+Regular Function : this - How/where the function is being called.
+Arrow Function: this - where the function is written (lexical /outer )
+
+
+Arrow function Limitation
+==========================
+-Arrow functions should not be used as object methods
+

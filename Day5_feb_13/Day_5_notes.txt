@@ -1,0 +1,16 @@
+functions:
+==============
+- Re-usable block of code.
+
+
+  1.pre-defined: console.log(),Math.max(),math.min()
+  2.User Defined: SimpleInterest() (Developer write)
+
+
+Javascript Objects/Classes
+===========================
+console  : log(),warn(),error(),table(),timeEnd()
+document : write(),getElementById(),querySelector()
+window   : alert(),prompt(),confirm(),atob(),btoa()
+Math     : max(),min(),sqrt(),cbrt()
+Array     :push(),pop()

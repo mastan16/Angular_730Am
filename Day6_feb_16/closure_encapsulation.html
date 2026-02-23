@@ -1,0 +1,40 @@
+<script>
+    var account={accNo:12345, accBal:5000}; // Encapsulated -No
+    console.log(account.accNo,account.accBal);
+    account.accBal=3000
+    console.log(account.accNo,account.accBal);
+
+
+    function openAccount(initalBal)
+    {
+        let accNo=112233;
+        let accBal=initalBal;
+    
+
+     return{
+        accInfo:function(){
+            console.log(`Account No:${accNo},Balance:${accBal}`)
+        },
+        deposit(amtToDeposit){
+            if(amtToDeposit<0)
+            {
+                alert('This amount cannot be deposied')
+            }
+            else
+            {   
+                accBal=accBal+amtToDeposit;
+            }
+            
+        }
+     }
+
+    }
+
+     let encapsulatedAcc=openAccount(5000);
+     console.log(encapsulatedAcc);
+     encapsulatedAcc.accInfo();
+     encapsulatedAcc.deposit(3000)
+     encapsulatedAcc.accInfo();
+
+
+</script>

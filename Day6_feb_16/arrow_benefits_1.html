@@ -1,0 +1,31 @@
+<script>
+class Student{
+    firstName='Mastanvali';
+    lastName='Shaik';
+
+    fullName1(){   //Regular : How the function is called (this-student)
+
+         console.log('fullName1:',this);
+         console.log(this.firstName,this.lastName);
+    }
+    fullName2=()=>{   //arrow:this  where the function is written (this-student)
+
+         console.log('fullName2:',this);
+         console.log(this.firstName,this.lastName);
+    }
+}
+let stuObj=new Student();
+stuObj.fullName1();
+stuObj.fullName2();
+
+//var a=stuObj.fullName1;  //cannot be stored
+var a=stuObj.fullName2;  //cannot be stored
+
+a();
+var b=a;
+b();
+
+var x=stuObj.fullName1;
+x();
+
+</script>

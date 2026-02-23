@@ -1,0 +1,23 @@
+<script>
+
+// Print the Abbreviation for a string
+//    input: 'Rabindra Nath Tagore'
+//    output: 'R. N. tagore
+
+let input='Rabindra Nath Tagore';
+let result='';
+let words=input.split(' ');
+
+for(let i=0;i<words.length;i++){
+if(i<words.length-1){
+    result=result+words[i][0].toUpperCase()+".";
+}
+else{
+    result=result+words[i].toLowerCase();
+}
+}
+
+console.log(result);
+
+
+</script>

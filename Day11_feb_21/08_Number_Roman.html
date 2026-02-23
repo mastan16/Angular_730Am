@@ -1,0 +1,30 @@
+<!-- Ask user to enter a number and convert that to Roman value
+   input:   9    12
+   output : IX   XII -->
+
+
+
+<script>
+ let num=12;
+ let romanMap=[
+   {value:1000,symbol:'M'},
+   {value:500,symbol:'D'},
+   {value:100,symbol:'C'},
+   {value:50,symbol:'L'},
+   {value:10,symbol:'X'},
+   {value:5,symbol:'V'},
+   {value:1,symbol:'I'}
+ ];
+
+
+ let result="";
+ for(let {value,symbol} of romanMap){
+    while(num>=value){
+        result=result+symbol;
+        num=num-value;
+    }
+    
+ }
+
+console.log('Result :',result);
+</script>

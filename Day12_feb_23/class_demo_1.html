@@ -1,0 +1,25 @@
+<script>
+  function add(a,b){   //normal function
+    console.log(`Addtion of ${a} and ${b} is ${a+b}`);
+  }
+ add(10,20)
+
+  //ES_5
+ function Student(roll, name, add, course){   //Constructor Function 
+    this.roll=roll;  
+    this.name=name;
+    this.add=add;
+    this.course=course;
+  }
+// any function  which will call by new keywork we called is as a constructor function
+
+  let std1=new Student(1,'Amrit','Hyderabad','Angular');
+  let std2=new Student(2,'Mastan','Pune','React');
+
+  console.log(std1);
+  console.log(std2);
+
+
+
+
+</script>

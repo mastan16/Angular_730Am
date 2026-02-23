@@ -1,0 +1,31 @@
+<script>
+
+    
+   let input= 'entertainment';
+  let count={};
+
+  
+//  for(char in input)
+//  {
+//     input[char]=input[char];
+//  console.log(input[char]);
+//   }
+
+
+  
+for(let i=0; i<input.length;i++)
+{
+    let char=input[i];
+    if(count[char])
+    {
+     count[char]=count[char]+1;
+
+    }
+    else
+    {
+       count[char]=1
+    }    
+  
+}
+ console.log(count); 
+</script>

@@ -1,0 +1,18 @@
+
+<!-- WAP to reverse words
+	input:- 'This is javascript class'
+	output:- 'class javascript is this' -->
+
+<script>
+    let str = 'This is Javascript class'
+
+    console.log(str.split(' ').reverse().join(' '));  // By using in-built method 
+
+    let str1=str.split(' ');
+    for (let i = str1.length - 1; i >= 0; i--) {        
+            str1 = str1 + str1[i];
+       
+    }
+    console.log(str1);
+
+</script>

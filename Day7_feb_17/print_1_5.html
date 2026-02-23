@@ -1,0 +1,40 @@
+<script>
+//1  2  3   4  5            but it is printing  as out put instead 6   6  6  6 6
+
+//  for(var i=1;i<=5;i++)
+//  {
+//     setTimeout(() => {
+//        console.log(i); 
+//     }, 1000*i);
+//  }
+
+ console.log("=======================");
+
+ //Even though if we write a normal function
+
+ for(var i=1;i<=5;i++)
+ {
+    function printIvalue(){
+        console.log(i)
+    }
+         
+   setTimeout(printIvalue,1000*i);
+ }
+ console.dir(printIvalue);
+
+ 
+ //console.log("//////////////////");
+
+ //for one more for loop
+
+//  for(let j=1;j<=5;j++)
+//  {
+//     function printJvalue(){
+//         console.log(j)
+//     }
+         
+//   setTimeout (printJvalue,1000*j);
+//  }
+// console.dir(printJvalue)
+
+</script>

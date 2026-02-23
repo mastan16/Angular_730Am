@@ -1,0 +1,17 @@
+<script>
+let user={name:'sanjay',role:'Trainer'};
+
+console.log(user.name);
+console.log(user.role);
+
+console.log(user.email);  //undefined
+
+//console.log(user.address.city);   ///error    // for this senario we need to go for optional chaining
+
+console.log(user?.address?.city);   ///error
+
+
+console.log('Last line of the code.....');
+
+
+</script>
