@@ -1,0 +1,29 @@
+module
+======
+
+-A module is a file that contains re-usable code & can export variables, functions, classes so that other files can import and use them.
+-code Organization, Resuability, avoid gloabl scope.
+
+
+-module Systems: CommonJs(CJS), ECMAScript(ESM)
+
+
+CommonJs
+========
+-This module system is commonely used in NodeJs
+To export:  module.exports
+To Import:  require()
+
+ESM
+===
+-This Module system is used by angular, react
+To export: export
+To Import: import
+
+2 types of export/import:
+    a.default export
+    b.named export
+ 
+
+Ex:
+ import React,{Component} from 'react'
